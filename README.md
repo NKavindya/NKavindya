@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./terminal-fox.gif" alt="Terminal preview of Nipuni Kavindya with Bloop the fox typing hello world" width="1200" />
+  <img src="./working-fox.gif" alt="Terminal preview of Nipuni Kavindya with Bloop the fox typing hello world" width="600" />
 </div>
 
 <p align="center">
@@ -95,3 +95,7 @@
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NKavindya&theme=radical" alt="NKavindya's GitHub Contribution"/>
   </a>
 </p>
+
+<div align="center">
+  <img src="./fox-walk.gif" alt="" width="1200" />
+</div>
