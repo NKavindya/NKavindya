@@ -1,9 +1,20 @@
 <div align="center">
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*pl3wnRCOkivJWOxG.png" alt="MasterHead" style="width: 550px; height: 170px;">
+  <img src="./terminal-fox.gif" alt="Terminal preview of Nipuni Kavindya with Bloop the fox typing hello world" width="900" />
 </div>
-<h3 align="center">Software Developer 👩🏽‍💻</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nkavindya&label=Profile%20views&color=0e75b6&style=flat" alt="nkavindya" /> </p>
+<h3 align="center">Software Engineer 👩🏽‍💻</h3>
+
+<p align="center">
+  <a href="https://nkavindya.github.io/nipuni-kavindya/">Portfolio</a>
+  ·
+  <a href="https://www.linkedin.com/in/nkavindya">LinkedIn</a>
+  ·
+  <a href="https://medium.com/@nkavindya">Medium</a>
+</p>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=nkavindya&label=Profile%20views&color=0e75b6&style=flat" alt="nkavindya" />
+</p>
 
 <p align="center">
 <h4>Languages</h4>
@@ -29,6 +40,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 ![Microservices](https://img.shields.io/badge/Microservices-FF6B6B?style=for-the-badge)
+![Authentication](https://img.shields.io/badge/Authentication_%26_Authorization-0F766E?style=for-the-badge)
 ![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge&logo=oauth&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![RBAC](https://img.shields.io/badge/RBAC-4CAF50?style=for-the-badge)
@@ -43,7 +55,7 @@
 <h4>AI & Emerging Technologies</h4>
 
 ![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/Large_Language_Models-6A0DAD?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLM_Applications-6A0DAD?style=for-the-badge)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF4081?style=for-the-badge)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-009688?style=for-the-badge)
 ![Meta Llama](https://img.shields.io/badge/Meta_Llama-0467DF?style=for-the-badge)
@@ -55,6 +67,7 @@
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
 ![Gitea](https://img.shields.io/badge/Gitea-609926?style=for-the-badge&logo=gitea&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 <h4>IDEs & Development Environment</h4>
@@ -65,35 +78,21 @@
 
 <h4>Engineering Focus</h4>
 
-![System Design](https://img.shields.io/badge/System_Design-0A66C2?style=for-the-badge)
+![System Architecture](https://img.shields.io/badge/System_Architecture-0A66C2?style=for-the-badge)
 ![Software Architecture](https://img.shields.io/badge/Software_Architecture-6C63FF?style=for-the-badge)
 ![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-FF5722?style=for-the-badge)
-![Event_Driven_Architecture](https://img.shields.io/badge/Event_Driven_Architecture-673AB7?style=for-the-badge)
-![Enterprise Solutions](https://img.shields.io/badge/Enterprise_Solutions-0078D4?style=for-the-badge)
-![AI_Assisted_Development](https://img.shields.io/badge/AI_Assisted_Development-00BFA5?style=for-the-badge)
+![Event-Driven Architecture](https://img.shields.io/badge/Event_Driven_Architecture-673AB7?style=for-the-badge)
+![Enterprise Solutions](https://img.shields.io/badge/Enterprise_Solution_Design-0078D4?style=for-the-badge)
+![AI-Assisted Development](https://img.shields.io/badge/AI_Assisted_Development-00BFA5?style=for-the-badge)
+![Spec-Driven Development](https://img.shields.io/badge/Spec_Driven_Development-1D4ED8?style=for-the-badge)
+![Technical Documentation](https://img.shields.io/badge/Technical_Documentation-475569?style=for-the-badge)
 
 </p>
 
-<br> <be>
-
-<div style="text-align: center;" align="center">
-  <img alt="Coding" width="450" src="https://miro.medium.com/v2/resize:fit:1400/0*yBvA5CnEX3Sd4aod.gif">
-</div>
-
-<br> <be>
+<br>
 
 <p align="center">
   <a href="https://github.com/NKavindya">
-    <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NKavindya&theme=radical" alt="NKavindya's GitHub Contribution"/>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NKavindya&theme=radical" alt="NKavindya's GitHub Contribution"/>
   </a>
 </p>
-
-
-
-
-
-
-
-
-
-
