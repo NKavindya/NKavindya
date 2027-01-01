@@ -1,14 +1,13 @@
 <div align="center">
-  <img src="./terminal-fox.gif" alt="Terminal preview of Nipuni Kavindya with Bloop the fox typing hello world" width="900" />
+  <img src="./terminal-fox.gif" alt="Terminal preview of Nipuni Kavindya with Bloop the fox typing hello world" width="1200" />
 </div>
 
-<h3 align="center">Software Engineer 👩🏽‍💻</h3>
-
 <p align="center">
+  >
   <a href="https://nkavindya.github.io/nipuni-kavindya/">Portfolio</a>
-  ·
+  >
   <a href="https://www.linkedin.com/in/nkavindya">LinkedIn</a>
-  ·
+  >
   <a href="https://medium.com/@nkavindya">Medium</a>
 </p>
 
